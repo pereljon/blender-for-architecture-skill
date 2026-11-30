@@ -103,7 +103,7 @@ Install from the skill-developer project root, after the release is approved:
 python3 scripts/install_skill.py blender-for-architecture <tag>
 ```
 
-Only `SKILL.md`, `CHANGELOG.md`, `reference/`, `scripts/`, and `templates/` ship in the install. `.gitattributes` export-ignores `README.md`, `docs/`, `dev/`, `tests/`, `.gitignore`, and `.gitattributes`. A session reads the installed version from the shipped `CHANGELOG.md`.
+Only `SKILL.md`, `CHANGELOG.md`, `LICENSE`, `reference/`, `scripts/`, and `templates/` ship in the install. `.gitattributes` export-ignores `README.md`, `docs/`, `dev/`, `tests/`, `.gitignore`, and `.gitattributes`. A session reads the installed version from the shipped `CHANGELOG.md`.
 
 Run the tests from the skill root. `timeout` is optional: `tests/run_tests.sh` falls back to `tests/with_timeout.py` when neither `timeout` nor `gtimeout` is on the path.
 
