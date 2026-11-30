@@ -57,5 +57,6 @@ Draw overlays as thin flat objects just under the cut, and create them only when
 - Add labels after the render with PIL, not as 3D text.
 - `project_points(points)` returns pixel positions for world points in the current camera. Write them to JSON for the PIL pass.
 - `annotate_plan.py IN.png OUT.png CALLOUTS.json` draws circled callouts. CALLOUTS.json uses the plan view's `center` and `width`, in project units.
-- Put a ruler in project units on a plan view when someone will read dimensions off it.
+- Put a ruler in project units on a plan view that goes to a trade, architect, or engineer.
+- Also add one when the user or owner asks to read a dimension off the plan.
 - Put scale props in perspectives.

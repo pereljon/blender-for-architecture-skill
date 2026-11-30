@@ -33,7 +33,7 @@ IfcOpenShell is the library that reads and writes IFC files. Bonsai is the Blend
 
 ### When to use them
 
-- Use IFC when the drawings must stay consistent with the model.
+- Use IFC when the user or owner asks for plans or sections generated from the model.
 - In IFC, a door or window sits in an opening of its wall and moves with the wall.
 - Use IFC when an architect or engineer needs a model file. Revit and ArchiCAD import IFC.
 - Keep furniture, finishes, site, and lighting in the scene script.

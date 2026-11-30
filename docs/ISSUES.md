@@ -69,6 +69,8 @@ State of the blender-for-architecture skill: open bugs, planned work, next steps
 
 ## Next steps
 
+- [/] Prove-a-negative rewrites (approved by the user 2026-11-30, after an independent review): on branch `prove-a-negative`, in `## Unreleased` of `CHANGELOG.md`. Findings and the reviewed text: project `dev/inputs/2026-11-30-prove-a-negative-findings.md`. Next: release and install, each with the user's approval.
+
 - v1.1.2 released (resolved 2026-10-22): merged to `main` at `800fa41`; suite 77 of 77 on `main` before the release prep; prep commit `7d0f90c` (`LIB = "v1.1.2"`, `## [1.1.2] - 2026-10-22`); tag and `main` pushed; GitHub release created; installed at `7d0f90c`; drift check `ok v1.1.2`. The suite on the tag ran 75 of 77: T58's CHANGELOG check still looked for `## Unreleased`, which the retitle had replaced. Fixed on `main` at `fb39543` (prefer the `[1.1.2]` section, as T48 does); suite 77 of 77 there. The tag was not moved.
 - Discovery eval (2026-10-22, fresh sonnet subagent, E8's prompt, empty scratch project, not told the name or path): pass. It loaded the installed skill, read the version from the shipped CHANGELOG (`## [1.1.2] - 2026-10-22`, cross-checked `.installed`), copied the scripts to `blender/lib/v1.1.2/`, pinned `LIB = "v1.1.2"`, wrote `blender/dimensions.md` and `blender/decisions.md`, used the `BLENDER=<path>; "$BLENDER"` form, and the preview printed `OK run_checks` and `DONE`. Its first run landed in the parent project folder by mistake; it moved the folders out and left no stray files (verified here).
 - Next, in order: tell both render project sessions (pair exemptions, buried and exposed marks). The T58 fix (`fb39543`) is pushed.

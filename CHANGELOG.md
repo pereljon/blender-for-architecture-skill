@@ -13,6 +13,12 @@ Conventions, kept from v1.1.0 on:
 
 - An MIT licence, in `LICENSE`. It ships with the skill.
 
+### Changed
+
+- A plan view gets a ruler when it goes to a trade, architect, or engineer, or when the user or owner asks to read a dimension off it.
+- IFC is used when the user or owner asks for plans or sections generated from the model.
+- `VIEWER` is set when the user, owner, or notes files give the main viewer's height; otherwise the 5'-7" default holds.
+
 ## [1.1.2] - 2026-10-22
 
 This patch release adds an exemption key and new output, which Semantic Versioning counts as a minor release. Decided on 2026-10-21 as a deviation, as for 1.1.1.

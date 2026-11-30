@@ -39,7 +39,7 @@ BLENDER=<path>; "$BLENDER" --factory-startup -b --python-exit-code 1 -P script.p
 3. Copy the skill folder's `scripts/*.py` and `*.json` into `blender/lib/vX.Y.Z/`. Never edit a version folder after you copy it.
 4. Copy `templates/scene_template.py` to `blender/build_<scene>.py`. Its `LIB` already names the installed version.
 5. Call `set_units("ft")` if the drawings are in feet. All helper lengths are then in feet.
-6. If the main viewer is not 5'-7", set `VIEWER` to their height in project units. The eye-level camera height follows from it.
+6. If the user, owner, or notes files give the main viewer's height, set `VIEWER` to it in project units. The eye-level camera height follows from it.
 7. Keep two notes files: the dimensions file and the decisions log. If the project has a `context/` folder, use `context/dimensions.md` and `context/decisions.md`. Otherwise use `blender/dimensions.md` and `blender/decisions.md`. For a quick preview outside a project, skip the notes files.
 8. Reconcile plan, elevation, site, and model numbers in the dimensions file. Before you build, add a site-photo checklist to it: fixture counts, ceiling steps, closet bays.
 9. Record owner decisions in the decisions log. Set each chosen value as the flag default in the scene script.
