@@ -18,6 +18,7 @@ Conventions, kept from v1.1.0 on:
 - A plan view gets a ruler when it goes to a trade, architect, or engineer, or when the user or owner asks to read a dimension off it.
 - IFC is used when the user or owner asks for plans or sections generated from the model.
 - `VIEWER` is set when the user, owner, or notes files give the main viewer's height; otherwise the 5'-7" default holds.
+- The model-file IFC rule puts its condition first, matching the IFC rule above it.
 
 ## [1.1.2] - 2026-10-22
 
